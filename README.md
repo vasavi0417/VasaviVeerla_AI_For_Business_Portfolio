@@ -1,8 +1,5 @@
-# VasaviVeerla_AI_For_Business_Portfolio
-Applied AI for Business Learning Portfolio – Hands-On Projects
-
 # Applied AI Solutions for Business and Technology<br>
-**Your Name:** Vasavi Veerla<br>
+**Name:** Vasavi Veerla<br>
 
 ## Reflection<br>
 
